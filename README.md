@@ -13,7 +13,7 @@
 
 🌱 I’m currently learning **System Admin, DBMS, Python, Penetration testing, Blue Team Fundamental**
 
-💬 Ask me about **Buffer Overflow, Vibe Coding, Cipher, CIA triad, Pentesting Workflow**
+💬 Ask me about **Linux, Python, Networking, Cloud Computing**
 
 
 </div>
